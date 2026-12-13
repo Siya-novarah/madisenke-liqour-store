@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - Beer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+      </div>
+
+      <div class="content">
+        <h1>Beer Section</h1>
+        <p>
+          Explore our wide selection of premium beers from around the world.
+        </p>
+      </div>
+
+      <!-- 660ml / 750ml Bottles -->
+      <div class="liquor-cards" id="section-660ml">
+        <div class="card">
+          <a href="product.html?id=amstel-lager-660">
+            <img src="images/Amstel Lager bottle.jpg" alt="Amstel Lager" />
+            <h2>Amstel Lager 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="24.99"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-label-750">
+            <img
+              src="images/Black lable bottle.webp"
+              alt="Carling Black Label"
+            />
+            <h2>Carling Black Label 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="29.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-double-malt-750">
+            <img
+              src="images/Castle Double Malt 660ml.png"
+              alt="Castle Double Malt"
+            />
+            <h2>Castle Double Malt 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="28.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-lager-750">
+            <img src="images/castle lagar bottle.JPG" alt="Castle Lager" />
+            <h2>Castle Lager 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="27.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-lite-660">
+            <img src="images/Castle Light 660ml.webp" alt="Castle Lite" />
+            <h2>Castle Lite 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="26.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=corona-600ml">
+            <img src="images/Corona 660.png" alt="Corona" />
+            <h2>Corona 600ML</h2>
+          </a>
+          <button class="add-to-cart-btn" data-product="Beer">
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=flying-fish-660">
+            <img src="images/Flying Fish bottle.jpg" alt="Flying Fish" />
+            <h2>Flying Fish 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="25.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hansa-lager-750">
+            <img src="images/hansa bottle.JPG" alt="Hansa Lager" />
+            <h2>Hansa Lager 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=heineken-660">
+            <img src="images/heineken bottle.webp" alt="Heineken" />
+            <h2>Heineken 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="34.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=milk-stout-750">
+            <img src="images/Milk Stout.JPG" alt="Milk Stout" />
+            <h2>Milk Stout 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="26.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sol-660">
+            <img src="images/Sol 660ml.avif" alt="Sol" />
+            <h2>Sol 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="32.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=stella-artois-660">
+            <img src="images/Stella Artois bottle.jpg" alt="Stella Artois" />
+            <h2>Stella Artois 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="35.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=striped-horse-lager-660">
+            <img
+              src="images/Striped Horse Lagar bottle.webp"
+              alt="Striped Horse Lager"
+            />
+            <h2>Striped Horse Lager 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="36.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=striped-horse-stout-660">
+            <img
+              src="images/Striped Horse Stout bottle.webp"
+              alt="Striped Horse Milk Stout"
+            />
+            <h2>Striped Horse Milk Stout 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="36.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=windhoek-draught-660">
+            <img
+              src="images/Windhoek Draught 660ml.png"
+              alt="Windhoek Draught"
+            />
+            <h2>Windhoek Draught 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="28.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=windhoek-lager-660">
+            <img src="images/Windhoek Lagar bottle.jpg" alt="Windhoek Lager" />
+            <h2>Windhoek Lager 660ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="28.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- 330ml Bottles -->
+      <div class="content">
+        <h1>330 ML</h1>
+      </div>
+      <div class="liquor-cards" id="section-330ml">
+        <div class="card">
+          <a href="product.html?id=amstel-330">
+            <img src="images/330 amstel.jpg" alt="Amstel Lager 330ml" />
+            <h2>Amstel Lager 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-label-330">
+            <img src="images/330 black.jpg" alt="Carling Black Label 330ml" />
+            <h2>Carling Black Label 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="17.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-double-malt-330">
+            <img
+              src="images/330 castle malt.png"
+              alt="Castle Double Malt 330ml"
+            />
+            <h2>Castle Double Malt 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="17.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-lager-330">
+            <img src="images/330 castle.webp" alt="Castle Lager 330ml" />
+            <h2>Castle Lager 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="15.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-lite-330">
+            <img src="images/330 castle light.webp" alt="Castle Lite 330ml" />
+            <h2>Castle Lite 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="15.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=corona-355">
+            <img src="images/355 corona.png" alt="Corona 355ml" />
+            <h2>Corona 355ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=flying-fish-330">
+            <img src="images/330 flying fish.jpg" alt="Flying Fish 330ml" />
+            <h2>Flying Fish 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="15.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hansa-330">
+            <img src="images/330 hansa.webp" alt="Hansa Pilsner 330ml" />
+            <h2>Hansa Pilsner 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="14.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=heineken-330">
+            <img src="images/330 heineken.webp" alt="Heineken 330ml" />
+            <h2>Heineken 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="21.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=milk-stout-330">
+            <img src="images/330 stout.webp" alt="Milk Stout" />
+            <h2>Milk Stout 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sol-330">
+            <img src="images/330 sol.jpg" alt="Sol 330ml" />
+            <h2>Sol 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="21.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=stella-330">
+            <img src="images/330 stella.webp" alt="Stella Artois" />
+            <h2>Stella Artois 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=striped-horse-lager-330">
+            <img
+              src="images/330 striped horse lager.webp"
+              alt="Striped Horse Lager 330ml"
+            />
+            <h2>Striped Horse Lager 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=striped-horse-stout-330">
+            <img
+              src="images/330 striped horse stout.webp"
+              alt="Striped Horse Milk Stout 330ml"
+            />
+            <h2>Striped Horse Milk Stout 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=windhoek-draught-330">
+            <img
+              src="images/330 windhoek draught.jpg"
+              alt="Windhoek Draught 330ml"
+            />
+            <h2>Windhoek Draught 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=windhoek-lager-330">
+            <img
+              src="images/330 windhoek lager.webp"
+              alt="Windhoek Lager 330ml"
+            />
+            <h2>Windhoek Lager 330ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Cans (500ml & 410ml) -->
+      <div class="content">
+        <h1>Cans</h1>
+      </div>
+      <div class="liquor-cards" id="section-500ml">
+        <div class="card">
+          <a href="product.html?id=amstel-500">
+            <img src="images/500 amstel lager.png" alt="Amstel Lager 500ml" />
+            <h2>Amstel Lager 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=amstel-radler-500">
+            <img
+              src="images/500 amstel radler.webp"
+              alt="Amstel Radler 500ml"
+            />
+            <h2>Amstel Radler 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-label-500">
+            <img
+              src="images/500 black label.jpg"
+              alt="Carling Black Label 500ml"
+            />
+            <h2>Carling Black Label 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="21.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-double-malt-410">
+            <img
+              src="images/410 castle malt.jpg"
+              alt="Castle Double Malt 410ml"
+            />
+            <h2>Castle Double Malt 410ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-lager-500">
+            <img src="images/500 castle lager.png" alt="Castle Lager 500ml" />
+            <h2>Castle Lager 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=castle-lite-500">
+            <img src="images/500 castle light.png" alt="Castle Lite 500ml" />
+            <h2>Castle Lite 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=corona-410">
+            <img src="images/410 corona.png" alt="Corona 410ml" />
+            <h2>Corona 410ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="27.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=flying-fish-apple-500">
+            <img
+              src="images/500 flying fish apple.jpg"
+              alt="Flying Fish Apple 500ml"
+            />
+            <h2>Flying Fish Apple 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=flying-fish-lemon-500">
+            <img
+              src="images/500 flying fish lemon.jpg"
+              alt="Flying Fish Lemon 500ml"
+            />
+            <h2>Flying Fish Lemon 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hansa-500">
+            <img src="images/500 hansa.webp" alt="Hansa Pilsner 500ml" />
+            <h2>Hansa Pilsner 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="17.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=heineken-500">
+            <img src="images/500 heineken.webp" alt="Heineken 500ml" />
+            <h2>Heineken 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=milk-stout-500">
+            <img src="images/500 milk stout.webp" alt="Milk Stout 500ml" />
+            <h2>Milk Stout 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sol-500">
+            <img src="images/500 sol.webp" alt="Sol 500ml" />
+            <h2>Sol 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="23.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=stella-500">
+            <img
+              src="images/500 stella artios.webp"
+              alt="Stella Artois 500ml"
+            />
+            <h2>Stella Artois 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="25.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=windhoek-draught-500">
+            <img
+              src="images/500 windhoek draught.webp"
+              alt="Windhoek Draught 500ml"
+            />
+            <h2>Windhoek Draught 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=windhoek-lager-500">
+            <img
+              src="images/500 windhek lager.jpg"
+              alt="Windhoek Lager 500ml"
+            />
+            <h2>Windhoek Lager 500ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Beer"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 09:00 – 21:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col" id="locations">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

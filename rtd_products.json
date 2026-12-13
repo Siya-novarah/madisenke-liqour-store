@@ -1,0 +1,986 @@
+[
+  {
+    "id": "redd-s-mxd-vodka-guarana-660ml",
+    "name": "Redd's MXD Vodka & Guarana 660ml",
+    "description": "A refreshing pre-mixed drink. Redd's MXD Vodka & Guarana 660ml is perfect for any occasion.",
+    "price": 28.99,
+    "image": "images/660 redds vodka&Guarana.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "660ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 26.99,
+      "24": 24.99,
+      "48": 22.99,
+      "96": 20.99,
+      "144": 18.99
+    }
+  },
+  {
+    "id": "redd-s-mxd-vodka-pine-660ml",
+    "name": "Redd's MXD Vodka & Pine 660ml",
+    "description": "A refreshing pre-mixed drink. Redd's MXD Vodka & Pine 660ml is perfect for any occasion.",
+    "price": 28.99,
+    "image": "images/660 redds's vodka&pine.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "660ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 26.99,
+      "24": 24.99,
+      "48": 22.99,
+      "96": 20.99,
+      "144": 18.99
+    }
+  },
+  {
+    "id": "belgravia-gin-dry-lemon-275ml",
+    "name": "Belgravia Gin & Dry Lemon 275ml",
+    "description": "A refreshing pre-mixed drink. Belgravia Gin & Dry Lemon 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/Belgravia-Gin-Dry-Lemon-275ml.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "belgravia-gin-tonic-275ml",
+    "name": "Belgravia Gin & Tonic 275ml",
+    "description": "A refreshing pre-mixed drink. Belgravia Gin & Tonic 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/Belgravia gin&tonic 275ml.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "black-crown-dry-lemon-marula-275ml",
+    "name": "Black Crown Dry Lemon & Marula 275ml",
+    "description": "A refreshing pre-mixed drink. Black Crown Dry Lemon & Marula 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 blackcrown dry lemon & marula.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "black-crown-gin-tonic-275ml",
+    "name": "Black Crown Gin & Tonic 275ml",
+    "description": "A refreshing pre-mixed drink. Black Crown Gin & Tonic 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 blackcrown gin & tonic.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "ice-tropez-275ml",
+    "name": "Ice Tropez 275ml",
+    "description": "A refreshing pre-mixed drink. Ice Tropez 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 ice tropez.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "klipdrift-cola-275ml",
+    "name": "Klipdrift & Cola 275ml",
+    "description": "A refreshing pre-mixed drink. Klipdrift & Cola 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 klipdrift & cola.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "red-square-blue-ice-275ml",
+    "name": "Red Square Blue Ice 275ml",
+    "description": "A refreshing pre-mixed drink. Red Square Blue Ice 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 red squre blue ice.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "red-square-pink-ice-275ml",
+    "name": "Red Square Pink Ice 275ml",
+    "description": "A refreshing pre-mixed drink. Red Square Pink Ice 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 red squre pink ice.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "red-square-purple-ice-275ml",
+    "name": "Red Square Purple Ice 275ml",
+    "description": "A refreshing pre-mixed drink. Red Square Purple Ice 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 red squre purple ice.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "red-square-red-ice-275ml",
+    "name": "Red Square Red Ice 275ml",
+    "description": "A refreshing pre-mixed drink. Red Square Red Ice 275ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/275 red squre red ice.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "275ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Glass Bottle"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "bahama-blue-hawaiian-440ml",
+    "name": "Bahama Blue Hawaiian 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Blue Hawaiian 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama blue hawaiian.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-cranberry-cosmopolitan-440ml",
+    "name": "Bahama Cranberry Cosmopolitan 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Cranberry Cosmopolitan 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama cranberry cosmopolitan.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-margarita-440ml",
+    "name": "Bahama Margarita 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Margarita 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama margarita.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-mint-lime-mojito-440ml",
+    "name": "Bahama Mint & Lime Mojito 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Mint & Lime Mojito 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama mint & lime mojito.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-peach-martini-440ml",
+    "name": "Bahama Peach Martini 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Peach Martini 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama peach martini.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-pina-colada-440ml",
+    "name": "Bahama Pina Colada 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Pina Colada 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama pina colada.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-strawberry-daiquiri-440ml",
+    "name": "Bahama Strawberry Daiquiri 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Strawberry Daiquiri 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama Strawberry Daiquiri.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-tropical-sunrise-440ml",
+    "name": "Bahama Tropical Sunrise 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Tropical Sunrise 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama tropical sunrise.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "bahama-watermelon-440ml",
+    "name": "Bahama Watermelon 440ml",
+    "description": "A refreshing pre-mixed drink. Bahama Watermelon 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 bahama watermalon.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "belgravia-gin-dry-lemon-440ml",
+    "name": "Belgravia Gin & Dry Lemon 440ml",
+    "description": "A refreshing pre-mixed drink. Belgravia Gin & Dry Lemon 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 belgravia gin & dry lemon.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "belgravia-gin-tonic-440ml",
+    "name": "Belgravia Gin & Tonic 440ml",
+    "description": "A refreshing pre-mixed drink. Belgravia Gin & Tonic 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 belgravia gin & tonic.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "black-crown-dry-lemon-marula-440ml",
+    "name": "Black Crown Dry Lemon & Marula 440ml",
+    "description": "A refreshing pre-mixed drink. Black Crown Dry Lemon & Marula 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 blackcrown dry lemon & marula.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "black-crown-gin-tonic-440ml",
+    "name": "Black Crown Gin & Tonic 440ml",
+    "description": "A refreshing pre-mixed drink. Black Crown Gin & Tonic 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 blackcrown gin & tonic.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "chateau-del-rei-sweet-rose-wine-250ml",
+    "name": "Chateau Del Rei Sweet Rose Wine 250ml",
+    "description": "A refreshing pre-mixed drink. Chateau Del Rei Sweet Rose Wine 250ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/250 chataeu rose wine.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "250ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "chateau-del-rei-sweet-red-wine-250ml",
+    "name": "Chateau Del Rei Sweet Red Wine 250ml",
+    "description": "A refreshing pre-mixed drink. Chateau Del Rei Sweet Red Wine 250ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/250 chateau red wine.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "250ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "chateau-del-rei-sweet-white-wine-250ml",
+    "name": "Chateau Del Rei Sweet White Wine 250ml",
+    "description": "A refreshing pre-mixed drink. Chateau Del Rei Sweet White Wine 250ml is perfect for any occasion.",
+    "price": 16.99,
+    "image": "images/250 chateau white wine.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "250ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 14.99,
+      "24": 12.99,
+      "48": 10.99,
+      "96": 8.99,
+      "144": 6.99
+    }
+  },
+  {
+    "id": "chiller-punch-peach-mango-440ml",
+    "name": "Chiller Punch Peach & Mango 440ml",
+    "description": "A refreshing pre-mixed drink. Chiller Punch Peach & Mango 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 chillers punch peach&mango.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "chiller-punch-tequil-sunrise-440ml",
+    "name": "Chiller Punch Tequil Sunrise 440ml",
+    "description": "A refreshing pre-mixed drink. Chiller Punch Tequil Sunrise 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 chillers punch tequila sunrise.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "detroit-energizer-440ml",
+    "name": "Detroit Energizer 440ml",
+    "description": "A refreshing pre-mixed drink. Detroit Energizer 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 detroit.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "gordons-gin-tonic-440ml",
+    "name": "Gordons Gin & Tonic 440ml",
+    "description": "A refreshing pre-mixed drink. Gordons Gin & Tonic 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 gordons gin & tonic.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "gordons-pink-tonic-440ml",
+    "name": "Gordons Pink & Tonic 440ml",
+    "description": "A refreshing pre-mixed drink. Gordons Pink & Tonic 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 gordons pink & tonic.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "klipdrift-cola-440ml",
+    "name": "Klipdrift & Cola 440ml",
+    "description": "A refreshing pre-mixed drink. Klipdrift & Cola 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 klipdrift & cola.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "mainstay-mojito-440ml",
+    "name": "Mainstay Mojito 440ml",
+    "description": "A refreshing pre-mixed drink. Mainstay Mojito 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 mainstay mojito.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "mainstay-passion-martini-440ml",
+    "name": "Mainstay Passion Martini 440ml",
+    "description": "A refreshing pre-mixed drink. Mainstay Passion Martini 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 mainstay passion martini.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "mainstay-pina-colada-440ml",
+    "name": "Mainstay Pina Colada 440ml",
+    "description": "A refreshing pre-mixed drink. Mainstay Pina Colada 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 mainstay pina colada.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "mainstay-gin-dry-lemon-440ml",
+    "name": "Mainstay Gin & Dry Lemon 440ml",
+    "description": "A refreshing pre-mixed drink. Mainstay Gin & Dry Lemon 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 mayfair gin & dry lemom.webp",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "redds-mxd-vodka-guarana-440ml",
+    "name": "Redds MXD Vodka & Guarana 440ml",
+    "description": "A refreshing pre-mixed drink. Redds MXD Vodka & Guarana 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 redds vodka&guarana.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "redds-mxd-vodka-pine-440ml",
+    "name": "Redds MXD Vodka & Pine 440ml",
+    "description": "A refreshing pre-mixed drink. Redds MXD Vodka & Pine 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 redds vodka&pine.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  },
+  {
+    "id": "smirnoff-pine-440ml",
+    "name": "Smirnoff Pine 440ml",
+    "description": "A refreshing pre-mixed drink. Smirnoff Pine 440ml is perfect for any occasion.",
+    "price": 22.99,
+    "image": "images/440 smirnoff pine twist.jpg",
+    "category": "Pre Mixed Drinks",
+    "stock": 100,
+    "shippingDays": "2-4",
+    "details": {
+      "Volume": "440ml",
+      "Alcohol Content": "5%",
+      "Type": "RTD",
+      "Country": "South Africa",
+      "Packaging": "Can"
+    },
+    "bulkPricing": {
+      "12": 20.99,
+      "24": 18.99,
+      "48": 16.99,
+      "96": 14.99,
+      "144": 12.99
+    }
+  }
+]

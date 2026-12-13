@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - RTD</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+      </div>
+
+      <div class="content">
+        <h1>RTD'S , Coolers and Cocktails</h1>
+      </div>
+
+      <!-- 660ml / 750ml Bottles -->
+      <div class="liquor-cards" id="section-660ml">
+        <div class="card">
+          <a href="product.html?id=redd-s-mxd-vodka-guarana-660ml">
+            <img
+              src="images/660 redds vodka&Guarana.jpg"
+              alt="Redd's MXD Vodka & Guarana 660ml"
+            />
+            <h2>Redd's MXD Vodka & Guarana 660ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="28.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=redd-s-mxd-vodka-pine-660ml">
+            <img
+              src="images/660 redds's vodka&pine.jpg"
+              alt="Redd's MXD Vodka & Pine"
+            />
+            <h2>Redd's MXD Vodka & Pine 660ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="28.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      <!-- Close 660ml container -->
+
+      <!-- 330ml Bottles -->
+      <div class="content">
+        <h1>330 ML</h1>
+      </div>
+      <div class="liquor-cards" id="section-330ml">
+        <div class="card">
+          <a href="product.html?id=belgravia-gin-dry-lemon-275ml">
+            <img
+              src="images/Belgravia-Gin-Dry-Lemon-275ml.jpg"
+              alt="Belgravia Gin & Dry Lemon 275ml"
+            />
+            <h2>Belgravia Gin & Dry Lemon 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=belgravia-gin-tonic-275ml">
+            <img
+              src="images/Belgravia gin&tonic 275ml.jpg"
+              alt="Belgravia Gin & Tonic 275ml"
+            />
+            <h2>Belgravia Gin & Tonic 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-crown-dry-lemon-marula-275ml">
+            <img
+              src="images/275 blackcrown dry lemon & marula.jpg"
+              alt="Black Crown Dry Lemon & Marula 275ml"
+            />
+            <h2>Black Crown Dry Lemon & Marula 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-crown-gin-tonic-275ml">
+            <img
+              src="images/275 blackcrown gin & tonic.jpg"
+              alt="Black Crown Gin & Tonic 275ml"
+            />
+            <h2>Black Crown Gin & Tonic 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=ice-tropez-275ml">
+            <img src="images/275 ice tropez.jpg" alt="Ice Tropez 275ml" />
+            <h2>Ice Tropez 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=klipdrift-cola-275ml">
+            <img
+              src="images/275 klipdrift & cola.jpg"
+              alt="Klipdrift & Cola 275ml"
+            />
+            <h2>Klipdrift & Cola 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=red-square-blue-ice-275ml">
+            <img
+              src="images/275 red squre blue ice.jpg"
+              alt="Red Square Blue Ice 275ml"
+            />
+            <h2>Red Squre Blue Ice 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=red-square-pink-ice-275ml">
+            <img
+              src="images/275 red squre pink ice.jpg"
+              alt="Red Square Pink Ice 275ml"
+            />
+            <h2>Red Squre Pink Ice 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=red-square-purple-ice-275ml">
+            <img
+              src="images/275 red squre purple ice.jpg"
+              alt="Reds Square Purple Ice 275ml"
+            />
+            <h2>Red Squre Purple Ice 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=red-square-red-ice-275ml">
+            <img
+              src="images/275 red squre red ice.jpg"
+              alt="Red Square Red Ice 275ml"
+            />
+            <h2>Red Squre Red Ice 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      <!-- Close 330ml container -->
+
+      <!-- Cans (500ml & 410ml) -->
+      <div class="content">
+        <h1>Cans</h1>
+      </div>
+      <div class="liquor-cards" id="section-500ml">
+        <div class="card">
+          <a href="product.html?id=bahama-blue-hawaiian-440ml">
+            <img
+              src="images/440 bahama blue hawaiian.webp"
+              alt="Bahama Blue Hawaiian 440ml"
+            />
+            <h2>Bahama Blue Hawaiian 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-cranberry-cosmopolitan-440ml">
+            <img
+              src="images/440 bahama cranberry cosmopolitan.webp"
+              alt="Bahama Cranberry Cosmopolitan 440ml"
+            />
+            <h2>Bahama Cranberry Cosmopolitan 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-margarita-440ml">
+            <img
+              src="images/440 bahama margarita.webp"
+              alt="Bahama Margarita 440ml"
+            />
+            <h2>Bahama Margarita 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-mint-lime-mojito-440ml">
+            <img
+              src="images/440 bahama mint & lime mojito.webp"
+              alt="Bahama Mint & Lime Mojito 440ml"
+            />
+            <h2>Bahama Mint & Lime Mojito 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-peach-martini-440ml">
+            <img
+              src="images/440 bahama peach martini.jpg"
+              alt="Bahama Peach Martini 440ml"
+            />
+            <h2>Bahama Peach Martini 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-pina-colada-440ml">
+            <img
+              src="images/440 bahama pina colada.webp"
+              alt="Bahama Pina Colada 440ml"
+            />
+            <h2>Bahama Pina Colada 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-strawberry-daiquiri-440ml">
+            <img
+              src="images/440 bahama Strawberry Daiquiri.jpg"
+              alt="Bahama Strewberry Daiquiri 400ml"
+            />
+            <h2>Bahama Strawberry Daiuquiri 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-tropical-sunrise-440ml">
+            <img
+              src="images/440 bahama tropical sunrise.jpg"
+              alt="Bahama Tropical Sunrise 440ml"
+            />
+            <h2>Bahama Tropical Sunrise 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bahama-watermelon-440ml">
+            <img
+              src="images/440 bahama watermalon.webp"
+              alt="Bahama Watermalon 440ml"
+            />
+            <h2>Bahama Watermalon 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=belgravia-gin-dry-lemon-440ml">
+            <img
+              src="images/440 belgravia gin & dry lemon.jpg"
+              alt="Belgravia Gin & Dry Lemon 440ml"
+            />
+            <h2>Belgravia Gin & Dry Lemon 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=belgravia-gin-tonic-440ml">
+            <img
+              src="images/440 belgravia gin & tonic.jpg"
+              alt="Belgravia Gin & Tonic 440ml"
+            />
+            <h2>Belgravia Gin & Tonic 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-crown-dry-lemon-marula-440ml">
+            <img
+              src="images/440 blackcrown dry lemon & marula.jpg"
+              alt="Black Crown Dry Lemon & Marula 440ml"
+            />
+            <h2>Black Crown Dry Lemon & Marula 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-crown-gin-tonic-440ml">
+            <img
+              src="images/440 blackcrown gin & tonic.jpg"
+              alt="Black Crown Gin & Tonic 440ml"
+            />
+            <h2>Black Crown Gin & Tonic 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-rose-wine-250ml">
+            <img
+              src="images/250 chataeu rose wine.jpg"
+              alt="Chateau Del Rei Sweet Rose wine 250ml"
+            />
+            <h2>Chateau Del Rei Sweet Rose Wine 250ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-red-wine-250ml">
+            <img
+              src="images/250 chateau red wine.jpg"
+              alt="Chateau Del Rei Sweet Red Wine 250ml"
+            />
+            <h2>Chateau Del Rei Sweet Red Wine 250ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-white-wine-250ml">
+            <img
+              src="images/250 chateau white wine.jpg"
+              alt="Chateau Del Rei Sweet White Wine 250ml"
+            />
+            <h2>Chateau Del Rei Sweet White Wine 250ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chiller-punch-peach-mango-440ml">
+            <img
+              src="images/440 chillers punch peach&mango.jpg"
+              alt="Chiller Punch Peach & Mango 440ml"
+            />
+            <h2>Chiller Punch Peach & Mango 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chiller-punch-tequil-sunrise-440ml">
+            <img
+              src="images/440 chillers punch tequila sunrise.jpg"
+              alt="Chiller Punch Tequila Sunrise 440ml"
+            />
+            <h2>Chiller Punch Tequil Sunrise 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=detroit-energizer-440ml">
+            <img src="images/440 detroit.webp" alt="Detroit Energizer 440ml" />
+            <h2>Detroit Energizer 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=gordons-gin-tonic-440ml">
+            <img
+              src="images/440 gordons gin & tonic.jpg"
+              alt="Gordons Gin & Tonic 440ml"
+            />
+            <h2>Gordons Gin & Tonic 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=gordons-pink-tonic-440ml">
+            <img
+              src="images/440 gordons pink & tonic.jpg"
+              alt="Gordons Pink & Tonic 440ml"
+            />
+            <h2>Gordons Pink & Tonic 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=klipdrift-cola-440ml">
+            <img
+              src="images/440 klipdrift & cola.jpg"
+              alt="Klipdrift & Cola 440ml"
+            />
+            <h2>Klipdrift & Cola 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=mainstay-mojito-440ml">
+            <img
+              src="images/440 mainstay mojito.webp"
+              alt="Mainstay Mojito 440ml"
+            />
+            <h2>Mainstay Mojito 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=mainstay-passion-martini-440ml">
+            <img
+              src="images/440 mainstay passion martini.webp"
+              alt="Mainstay Passion Martini 440ml"
+            />
+            <h2>Mainstay Passion Martini 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=mainstay-pina-colada-440ml">
+            <img
+              src="images/440 mainstay pina colada.webp"
+              alt="Mainstay Pina COlada 440ml"
+            />
+            <h2>Mainstay Pina Colada 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=mainstay-gin-dry-lemon-440ml">
+            <img
+              src="images/440 mayfair gin & dry lemom.webp"
+              alt="Mayfair Gin & Dry Lemon 440ml"
+            />
+            <h2>Mainstay Gin & Dry Lemon 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=redds-mxd-vodka-guarana-440ml">
+            <img
+              src="images/440 redds vodka&guarana.jpg"
+              alt="Redds MXD Vodka & Guarana 440ml"
+            />
+            <h2>Redds MXD Vodka & Guarana 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=redds-mxd-vodka-pine-440ml">
+            <img
+              src="images/440 redds vodka&pine.jpg"
+              alt="Redds MXD Vodka & Pine 440ml"
+            />
+            <h2>Redds MXD Vodka & Pine 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=smirnoff-pine-440ml">
+            <img
+              src="images/440 smirnoff pine twist.jpg"
+              alt="Smirnoff Pine 440ml"
+            />
+            <h2>Smirnoff Pine 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      <!-- Close Cans container -->
+    </header>
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 09:00 – 21:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col" id="locations">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

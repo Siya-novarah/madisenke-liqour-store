@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - Ciders</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+      </div>
+
+      <div class="content">
+        <h1>Cider Section</h1>
+      </div>
+
+      <!-- Bottles -->
+      <div class="liquor-cards" id="section-500ml">
+        <div class="card">
+          <a href="product.html?id=brutal-ruby-620">
+            <img src="images/brutal ruby 620ml.png" alt="Brutal Ruby 620ml" />
+            <h2>Brutal Ruby 620ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-ruby-500">
+            <img src="images/brutal ruby 500ml.png" alt="Brutal Ruby 500ml" />
+            <h2>Brutal Ruby 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-dry-bottle">
+            <img src="images/Hunters Dry bottle.JPG" alt="Hunters Dry" />
+            <h2>Hunters Dry</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-gold-660">
+            <img
+              src="images/Hunters Gold bottle.webp"
+              alt="Hunters Gold 660ml"
+            />
+            <h2>Hunters Gold 660ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=savanna-dry-500">
+            <img src="images/savanna 500ml.jpg" alt="Savanna Dry 500ml" />
+            <h2>Savanna Dry 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=savanna-angry-500">
+            <img
+              src="images/Savanna angry 500ml.jpg"
+              alt="Savanna Angry Lemon 500ml"
+            />
+            <h2>Savanna Angry Lemon 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-apple-660">
+            <img
+              src="images/strongbow apple 660ml.png"
+              alt="Strongbow Apple 660ml"
+            />
+            <h2>Strongbow Apple 660ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-berry-660">
+            <img
+              src="images/strongbow berry 660ml.png"
+              alt="Strongbow Berry 660ml"
+            />
+            <h2>Strongbow Berry 660ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- 275ml & 330ml -->
+      <div class="content">
+        <h1>275ml & 330ml</h1>
+      </div>
+      <div class="liquor-cards" id="section-330ml">
+        <div class="card">
+          <a href="product.html?id=belgravia-gin-dry-lemon-275ml">
+            <img
+              src="images/Belgravia-Gin-Dry-Lemon-275ml.jpg"
+              alt="Belgravia Gin Dry Lemon 275ml"
+            />
+            <h2>Belgravia Gin Dry Lemon 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=belgravia-gin-tonic-275ml">
+            <img
+              src="images/Belgravia gin&tonic 275ml.jpg"
+              alt="Belgravia Gin & Tonic 275ml"
+            />
+            <h2>Belgravia Gin & Tonic 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Pre Mixed Drinks"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bernini-amber-275ml">
+            <img src="images/Bernini Amber 275.jpg" alt="Bernini Amber 275ml" />
+            <h2>Bernini Amber 275ml</h2>
+          </a>
+          <button class="add-to-cart-btn" data-product="Cider">
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bernini-blush-275ml">
+            <img
+              src="images/Bernini Blush 275.webp"
+              alt="Bernini Blush 275ml"
+            />
+            <h2>Bernini Blush 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bernini-classic-275ml">
+            <img
+              src="images/Bernini Classic 275.jpg"
+              alt="Bernini Classic 275ml"
+            />
+            <h2>Bernini Classic 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-litchi-275ml">
+            <img
+              src="images/brutal litchi 275.webp"
+              alt="Brutal Litchi 275ml"
+            />
+            <h2>Brutal Litchi 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-ruby-apple-275ml">
+            <img
+              src="images/brutal ruby 275.webp"
+              alt="Brutal Ruby Apple 275ml"
+            />
+            <h2>Brutal Ruby Apple 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-strawberry-275ml">
+            <img
+              src="images/brutal berry 275.webp"
+              alt="Brutal Strawberry 275ml"
+            />
+            <h2>Brutal Strawberry 275ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-dry-330">
+            <img src="images/330 hunters dry.webp" alt="Hunters Dry 330ml" />
+            <h2>Hunters Dry 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-extreme-275ml">
+            <img
+              src="images/Hunters-Extreme-nrb-275ml.webp"
+              alt="Hunters Extreme 275ml"
+            />
+            <h2>Hunters Extreme 275ml</h2>
+          </a>
+          <button class="add-to-cart-btn" data-product="Cider">
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-gold-330ml">
+            <img src="images/330 hunters gold.jpeg" alt="Hunters Gold 330ml" />
+            <h2>Hunters Gold 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=kix-330ml">
+            <img src="images/330 kix.png" alt="Kix 330ml" />
+            <h2>Kix 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=savanna-angry-lemon-330ml">
+            <img
+              src="images/330 savanna angry.jpg"
+              alt="Savanna Angry Lemon 330ml"
+            />
+            <h2>Savanna Angry Lemon 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=savanna-dry-330">
+            <img src="images/330 savanna dry.png" alt="Savanna Dry 330ml" />
+            <h2>Savanna Dry 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+            data-price="18.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=savanna-neat-330ml">
+            <img src="images/330 savanna neat.png" alt="Savanna Neat 330ml" />
+            <h2>Savanna Neat 330ml</h2>
+          </a>
+          <button class="add-to-cart-btn" data-product="Cider">
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-gold-apple-330ml">
+            <img
+              src="images/330 strongbow gold apple.jpg"
+              alt="Strongbow Gold Apple 330ml"
+            />
+            <h2>Strongbow Gold Apple 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-red-berry-330ml">
+            <img
+              src="images/330 strongbow red berry.jpg"
+              alt="Strongbow Red Berry 330ml"
+            />
+            <h2>Strongbow Red Berry 330ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Cans -->
+      <div class="content">
+        <h1>Cans</h1>
+      </div>
+      <div class="liquor-cards" id="section-500ml">
+        <div class="card">
+          <a href="product.html?id=bernini-amber-500ml">
+            <img src="images/500 bernini amber.jpg" alt="Bernini Amber 500ml" />
+            <h2>Bernini Amber 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bernini-blush-500ml">
+            <img src="images/500 bernini blush.jpg" alt="Bernini Blush 500ml" />
+            <h2>Bernini Blush 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bernini-classic-500ml">
+            <img
+              src="images/500 bernini classic.jpg"
+              alt="Bernini Classic 500ml"
+            />
+            <h2>Bernini Classic 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bernini-mimosa-500ml">
+            <img
+              src="images/500 bernini mimosa.jpg"
+              alt="Bernini Mimosa 500ml"
+            />
+            <h2>Bernini Mimosa 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-fruit-litchi-500ml">
+            <img
+              src="images/500 brutal litchi.jpg"
+              alt="Brutal Fruit Litchi 500ml"
+            />
+            <h2>Brutal Fruit Litchi 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-fruit-ruby-apple-500ml">
+            <img
+              src="images/500 brutal ruby.jpg"
+              alt="Brutal Fruit Ruby Apple 500ml"
+            />
+            <h2>Brutal Fruit Ruby Apple 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=brutal-fruit-strawberry-500ml">
+            <img
+              src="images/500 brutal strawberry.jpg"
+              alt="Brutal Fruit Strawberry 500ml"
+            />
+            <h2>Brutal Fruit Strawberry 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-dry-440ml">
+            <img src="images/440 hunters dry.jpg" alt="Hunters Dry 440ml" />
+            <h2>Hunters Dry 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-extreme-440ml">
+            <img
+              src="images/440 hunters extreme.jpg"
+              alt="Hunters Extreme 440ml"
+            />
+            <h2>Hunters Extreme 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=hunters-gold-440ml">
+            <img src="images/440 hunters gold.jpg" alt="Hunters Gold 440ml" />
+            <h2>Hunters Gold 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=kix-wildberry-440ml">
+            <img src="images/440 kix wildberry.jpg" alt="Kix Wildberry 440ml" />
+            <h2>Kix Wildberry 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=kix-440ml">
+            <img src="images/440 kix.jpg" alt="Kix 440ml" />
+            <h2>Kix 440ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-dry-500ml">
+            <img src="images/500 strongbow dry.jpg" alt="Strongbow Dry 500ml" />
+            <h2>Strongbow Dry 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-red-berry-500ml">
+            <img
+              src="images/500 strongbow red berry.jpg"
+              alt="Strongbow Red Berry 500ml"
+            />
+            <h2>Strongbow Red Berry 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=strongbow-ultra-strawberry-lime-500ml">
+            <img
+              src="images/500 strongbow Ultra.jpg"
+              alt="Strongbow Ultra Strawberry&Lime 500ml"
+            />
+            <h2>Strongbow Ultra Strawberry&Lime 500ml</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Cider"
+            data-price="22.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 09:00 – 21:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col" id="locations">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

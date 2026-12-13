@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Madisenke Liquor Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li>
+              <a href="admin.html" id="admin-nav-link" style="display: none"
+                ><i class="fas fa-tachometer-alt"></i> Admin</a
+              >
+            </li>
+          </ul>
+
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+
+      <div class="user-actions">
+        <div class="user-greeting" id="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span class="user-name" id="user-name-display">Sign In</span>
+          <i
+            class="fas fa-chevron-down"
+            style="font-size: 0.7rem; margin-left: 4px"
+          ></i>
+          <div class="user-dropdown" id="user-dropdown">
+            <div class="user-dropdown-header">
+              <div class="dd-name"></div>
+              <div class="dd-email"></div>
+            </div>
+            <button
+              class="user-dropdown-item"
+              id="auth-admin-btn"
+              style="display: none"
+            >
+              <i class="fas fa-tachometer-alt"></i> Admin Dashboard
+            </button>
+            <button
+              class="user-dropdown-item dd-danger"
+              id="auth-signout-btn"
+              style="display: none"
+            >
+              <i class="fas fa-sign-out-alt"></i> Sign Out
+            </button>
+          </div>
+        </div>
+
+        <!-- Cart icon (LEFT) -->
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+
+        <!-- Search bar (RIGHT) -->
+        <div class="search-bar">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+          <button id="searchButton"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+
+      <div class="slider-container">
+        <div class="slider-track">
+          <div class="slide">
+            <img src="adds/Pearl X add.png" alt="Summer Sale" />
+            <div class="slide-content">
+              <h2>Pearl X COMING SOON</h2>
+              <button class="slide-btn">Explore</button>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="adds/Egoli products.png" alt="Egoli Products" />
+            <div class="slide-content">
+              <h2>Shop Egoli Products</h2>
+              <button class="slide-btn">Shop Now</button>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="adds/Bon vivant products.png" alt="Bon vivant Products" />
+            <div class="slide-content">
+              <h2>Shop Bon Vivant Products</h2>
+              <button class="slide-btn">Shop Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="slider-dots">
+          <button class="dot active" data-index="0"></button>
+          <button class="dot" data-index="1"></button>
+          <button class="dot" data-index="2"></button>
+        </div>
+      </div>
+
+      <div class="liquor-cards">
+        <div class="card category-card">
+          <img src="images/Black lable bottle.webp" alt="Beer" />
+          <a href="beer.html"><h2>Beer</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/savanna 500ml.jpg" alt="Cider" />
+          <a href="cider.html"><h2>Cider</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/Robertson Winery.jpg" alt="Wine" />
+          <a href="wines.html"><h2>Wines</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/Klipdrift Brandy 750ml.jpg" alt="Brandy" />
+          <a href="brandy.html"><h2>Brandy</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/Jameson Irish Whiskey.jpg" alt="Whiskey" />
+          <a href="whiskey.html"><h2>Whiskey</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/smirnoff 1818 750ml.jpg" alt="Vodka" />
+          <a href="vodka.html"><h2>Vodka</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/Gordon's 750ml.jpg" alt="Gin" />
+          <a href="gin.html"><h2>Gin</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/Hennessy_Cognac_Vs_.webp" alt="cognac" />
+          <a href="cognac.html"><h2>Cognac</h2></a>
+        </div>
+
+        <div class="card category-card">
+          <img src="images/660 redds's vodka&pine.jpg" alt="Pre Mixed Drinks" />
+          <a href="rtd.html"><h2>Pre Mixed Drinks</h2></a>
+        </div>
+        <div class="card category-card">
+          <img src="images/Jagermeister Digestif.jpg" alt="Liqueurs" />
+          <a href="Liqueur.html"><h2>Liqueurs</h2></a>
+        </div>
+        <div class="card category-card">
+          <img src="images/Bug Blue.jpg" alt="Mini Bar" />
+          <a href="#"><h2>Mini Bar</h2></a>
+        </div>
+      </div>
+    </header>
+
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 08:30 – 20:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 09:00 – 15:30</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane street , Tsakani , Brakpan , 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala street , Tsakani , Brakpan , 1550 , GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street , Tsakani , Brakpan , 1550 , GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js?v=2"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

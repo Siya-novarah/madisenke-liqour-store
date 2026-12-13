@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details – Madisenke Liquor Store</title>
+    <meta
+      name="description"
+      content="View product details, pricing, and bulk order options at Madisenke Liquor Store."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="product.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- User actions: Sign In, Cart, Search -->
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span id="auth-signin-trigger" style="cursor: pointer">Sign In</span>
+        </div>
+        <!-- Cart icon link with badge -->
+        <a href="cart.html" class="cart-icon-link" id="cartIconLink">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </a>
+        <div class="search-bar">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+          <button id="searchButton"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Product Page Content -->
+    <main class="product-page" id="product-page">
+      <!-- Loading State -->
+      <div class="loading-state" id="loading-state">
+        <div class="loading-spinner"></div>
+        <p>Loading product details…</p>
+      </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+      <i class="fas fa-check-circle"></i>
+      <span id="toast-message">Item added to cart!</span>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

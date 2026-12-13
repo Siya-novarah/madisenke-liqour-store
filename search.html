@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - Search Results</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li>
+              <a href="admin.html" id="admin-nav-link" style="display: none"
+                ><i class="fas fa-tachometer-alt"></i> Admin</a
+              >
+            </li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+        <div class="search-bar">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+          <button id="searchButton"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+
+      <div class="content" style="padding-top: 40px; text-align: center">
+        <h1>Search Results</h1>
+        <p
+          id="search-query-display"
+          style="color: #666; font-size: 1.2rem; margin-top: 10px"
+        ></p>
+      </div>
+
+      <div
+        class="liquor-cards"
+        id="search-results"
+        style="min-height: 400px; padding-top: 40px"
+      >
+        <!-- Results will be loaded here dynamically -->
+      </div>
+    </header>
+
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more.
+          </p>
+        </div>
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="footer-social-link"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Toast logic is in script.js -->
+    <div id="toast" class="toast">
+      <span id="toast-message"></span>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="search.js"></script>
+    <script>
+      // Show admin link if user is admin
+      document.addEventListener("DOMContentLoaded", async () => {
+        try {
+          if (typeof isAdmin === "function") {
+            const adminCheck = await isAdmin();
+            if (adminCheck) {
+              const link = document.getElementById("admin-nav-link");
+              if (link) link.style.display = "";
+            }
+          }
+        } catch (e) {}
+      });
+    </script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout – Madisenke Liquor Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav>
+        <!-- Paste your standard navbar code here -->
+      </nav>
+    </header>
+
+    <main class="checkout-page">
+      <div class="checkout-container">
+        <!-- Left Side: Order Summary -->
+        <div class="checkout-summary-section">
+          <h2><i class="fas fa-shopping-bag"></i> Order Summary</h2>
+          <div id="checkout-summary-items" class="summary-items-list">
+            <!-- Items will be injected here by checkout.js -->
+            <p>Loading cart...</p>
+          </div>
+          <hr class="summary-divider" />
+          <div class="summary-total">
+            <strong>Total:</strong>
+            <span id="checkout-total-price">R0.00</span>
+          </div>
+        </div>
+
+        <!-- Right Side: Checkout Form -->
+        <div class="checkout-form-section">
+          <h2>Checkout Details</h2>
+
+          <form id="checkout-form">
+            <h3>How would you like to receive your order?</h3>
+            <!-- Fulfillment Toggle -->
+            <div class="fulfillment-toggle">
+              <label class="radio-card">
+                <input
+                  type="radio"
+                  name="fulfillment"
+                  value="Delivery"
+                  checked
+                />
+                <span class="radio-label"
+                  ><i class="fas fa-truck"></i> Delivery</span
+                >
+              </label>
+              <label class="radio-card">
+                <input
+                  type="radio"
+                  name="fulfillment"
+                  value="Collection"
+                />
+                <span class="radio-label"
+                  ><i class="fas fa-store"></i> Collect in Store</span
+                >
+              </label>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+              <label for="checkout-phone">Phone Number *</label>
+              <input
+                type="tel"
+                id="checkout-phone"
+                placeholder="e.g. 082 123 4567"
+                required
+              />
+            </div>
+
+            <!-- DELIVERY FIELDS -->
+            <div id="delivery-fields">
+              <div class="form-group">
+                <label for="checkout-address">Delivery Address *</label>
+                <textarea
+                  id="checkout-address"
+                  rows="3"
+                  placeholder="Street address, Suburb, City, Postal Code"
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label for="checkout-payment-delivery">Payment Method *</label>
+                <select id="checkout-payment-delivery">
+                  <option value="Online Payment">
+                    Online Payment (Card / EFT)
+                  </option>
+                </select>
+                <small style="color: #666; display: block; margin-top: 5px">
+                  We only accept online payments for deliveries for safety and
+                  security reasons.
+                </small>
+              </div>
+            </div>
+
+            <!-- COLLECTION FIELDS -->
+            <div id="collection-fields" style="display: none">
+              <div class="form-group">
+                <label for="checkout-branch">Select Branch *</label>
+                <select id="checkout-branch">
+                  <option value="Main Branch (2331 Masiyane Street)">
+                    Main Branch - 2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+                  </option>
+                  <option value="2nd location (115 Bhala Street)">
+                    2nd location - 115 Bhala Street, Tsakani, Brakpan, 1550, GP
+                  </option>
+                  <option value="3rd location (1303 Mbula Street)">
+                    3rd location - 1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+                  </option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="checkout-payment-collection"
+                  >Payment Method *</label
+                >
+                <select id="checkout-payment-collection">
+                  <option value="Pay Online">Pay Online Now</option>
+                  <option value="Pay in Store">
+                    Pay in Store (Card / Cash)
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Age Checkbox -->
+            <div class="form-group checkbox-group" style="margin-top: 20px">
+              <input type="checkbox" id="age-confirm" required />
+              <label for="age-confirm">
+                I confirm I am over 18 years old and understand that ID will be
+                required upon collection/delivery.
+              </label>
+            </div>
+
+            <p id="checkout-error" class="checkout-error" role="alert" aria-live="polite"></p>
+
+            <!-- Place Order Button -->
+            <button type="submit" id="place-order-btn" class="submit-btn">
+              Place Order
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="age-gate.js"></script>
+    <script src="config.js"></script>
+    <script src="auth.js"></script>
+    <script src="checkout.js"></script>
+  </body>
+</html>

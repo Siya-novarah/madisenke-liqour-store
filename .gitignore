@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.vscode/
+.mcp.json
+supabase/.temp/
+images/rental housing act.pdf
+read me.exe
+Thumbs.db
+.DS_Store

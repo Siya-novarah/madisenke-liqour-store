@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Your Cart – Madisenke Liquor Store</title>
+    <meta name="description" content="Review your cart and proceed to checkout." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <style>
+      /* ── Cart page styles ── */
+      .cart-page { min-height: 70vh; padding: 32px 16px 64px; }
+      .cart-wrapper { max-width: 960px; margin: 0 auto; }
+      .cart-page h1 { font-size: 2rem; margin-bottom: 28px; color: #1a237e; display: flex; align-items: center; gap: 12px; }
+      .cart-page h1 i { color: #1565c0; }
+
+      /* Item card */
+      .cart-item {
+        display: grid;
+        grid-template-columns: 80px 1fr auto auto auto;
+        align-items: center; gap: 16px;
+        background: #fff; border-radius: 14px;
+        padding: 16px 20px; margin-bottom: 14px;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+        transition: box-shadow 0.2s;
+      }
+      .cart-item:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.12); }
+      .ci-img { width: 70px; height: 70px; object-fit: contain; border-radius: 8px; background: #f5f5f5; }
+      .ci-name { font-weight: 700; font-size: 1rem; margin: 0 0 4px; color: #1a1a2e; }
+      .ci-price { font-size: 0.85rem; color: #666; }
+      .ci-notes { font-size: 0.8rem; color: #888; margin-top: 4px; }
+      .ci-qty {
+        display: flex; align-items: center; gap: 8px;
+        background: #f5f7ff; border-radius: 50px; padding: 4px 8px;
+      }
+      .qty-dec, .qty-inc {
+        background: none; border: none; cursor: pointer;
+        width: 28px; height: 28px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        color: #1565c0; transition: background 0.15s; font-size: 0.8rem;
+      }
+      .qty-dec:hover, .qty-inc:hover { background: #e3f2fd; }
+      .qty-val { font-weight: 700; min-width: 24px; text-align: center; font-size: 1rem; }
+      .ci-line-total { font-weight: 700; font-size: 1.05rem; color: #1565c0; min-width: 80px; text-align: right; }
+      .ci-remove {
+        background: none; border: none; cursor: pointer;
+        color: #bbb; font-size: 1rem; padding: 6px;
+        border-radius: 6px; transition: all 0.15s;
+      }
+      .ci-remove:hover { color: #e53935; background: #ffebee; }
+
+      /* Summary */
+      .cart-summary-panel {
+        background: #fff; border-radius: 16px;
+        padding: 24px 28px; box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+        margin-top: 24px;
+      }
+      .summary-row {
+        display: flex; justify-content: space-between;
+        align-items: center; padding: 10px 0;
+        border-bottom: 1px solid #f0f0f0; font-size: 0.95rem;
+      }
+      .summary-row:last-of-type { border-bottom: none; }
+      .summary-row .label { color: #666; }
+      .summary-row .amount { font-weight: 700; color: #1a1a2e; font-size: 1.05rem; }
+      .summary-total .amount { font-size: 1.3rem; color: #1565c0; }
+
+      .order-notes-wrap { margin: 20px 0; }
+      .order-notes-wrap label { font-weight: 600; color: #555; font-size: 0.9rem; display: block; margin-bottom: 8px; }
+      .order-notes-wrap textarea {
+        width: 100%; padding: 10px 14px; border: 2px solid #e0e0e0;
+        border-radius: 10px; font-size: 0.95rem; resize: vertical;
+        min-height: 80px; box-sizing: border-box; outline: none;
+        font-family: inherit; transition: border-color 0.2s;
+      }
+      .order-notes-wrap textarea:focus { border-color: #1565c0; }
+
+      .checkout-btn {
+        width: 100%; padding: 15px; border: none; border-radius: 12px;
+        background: linear-gradient(135deg, #1565c0, #0d47a1);
+        color: #fff; font-size: 1.05rem; font-weight: 700; cursor: pointer;
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        box-shadow: 0 4px 18px rgba(21,101,192,0.35);
+        transition: all 0.2s; margin-top: 18px;
+      }
+      .checkout-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(21,101,192,0.45); }
+      .checkout-btn:disabled { opacity: 0.65; cursor: not-allowed; }
+
+      /* Empty state */
+      .empty-cart-message {
+        display: none; flex-direction: column; align-items: center;
+        justify-content: center; padding: 80px 20px; text-align: center; color: #aaa;
+      }
+      .empty-cart-message i { font-size: 4rem; margin-bottom: 20px; color: #ddd; }
+      .empty-cart-message p { font-size: 1.2rem; margin-bottom: 24px; }
+      .continue-shopping-btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: linear-gradient(135deg,#1565c0,#0d47a1); color:#fff;
+        padding: 12px 28px; border-radius: 50px; text-decoration: none;
+        font-weight: 600; font-size: 0.95rem; transition: all 0.2s;
+        box-shadow: 0 3px 12px rgba(21,101,192,0.3);
+      }
+      .continue-shopping-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 18px rgba(21,101,192,0.4); }
+
+      /* Order success */
+      .order-success {
+        text-align: center; padding: 60px 20px; color: #333;
+      }
+      .success-icon { font-size: 4rem; color: #43a047; margin-bottom: 20px; }
+      .order-success h2 { font-size: 1.8rem; color: #1a237e; margin-bottom: 12px; }
+      .order-success p { color: #666; margin-bottom: 8px; }
+      .order-success .continue-shopping-btn { margin-top: 24px; }
+
+      /* Toast overrides */
+      .toast.toast-warn  { background: linear-gradient(135deg,#f57c00,#ef6c00); }
+      .toast.toast-error { background: linear-gradient(135deg,#c62828,#b71c1c); }
+
+      @media (max-width: 600px) {
+        .cart-item { grid-template-columns: 60px 1fr; gap: 12px; }
+        .ci-qty, .ci-line-total, .ci-remove { grid-column: 2; }
+        .ci-line-total { text-align: left; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="admin.html" id="admin-nav-link" style="display:none;"><i class="fas fa-tachometer-alt"></i> Admin</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span id="auth-signin-trigger" style="cursor:pointer;font-weight:600;">Sign In</span>
+        </div>
+        <a href="cart.html" class="cart-icon-link" id="cartIconLink">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="cart-page">
+      <div class="cart-wrapper">
+        <h1><i class="fas fa-shopping-cart"></i> Your Cart</h1>
+
+        <div id="cart-items-container"></div>
+
+        <div id="empty-cart-message" class="empty-cart-message">
+          <i class="fas fa-shopping-cart"></i>
+          <p>Your cart is empty.</p>
+          <a href="index.html" class="continue-shopping-btn">
+            <i class="fas fa-arrow-left"></i> Continue Shopping
+          </a>
+        </div>
+
+        <div id="cart-summary" class="cart-summary-panel" style="display:none;">
+          <div class="summary-row">
+            <span class="label">Subtotal</span>
+            <span class="amount" id="cart-subtotal">R0.00</span>
+          </div>
+          <div class="summary-row">
+            <span class="label">Shipping</span>
+            <span class="amount" style="color:#888;font-size:0.9rem;">Calculated at checkout</span>
+          </div>
+          <div class="summary-row summary-total">
+            <span class="label" style="font-weight:700;font-size:1.05rem;">Total</span>
+            <span class="amount" id="cart-total">R0.00</span>
+          </div>
+
+          <div class="order-notes-wrap">
+            <label for="order-notes"><i class="fas fa-sticky-note"></i> Order Notes (optional)</label>
+            <textarea id="order-notes" placeholder="Special delivery instructions, gift message, etc…"></textarea>
+          </div>
+
+          <button id="checkout-btn" class="checkout-btn" type="button">
+             <i class="fas fa-lock"></i> Proceed to Checkout
+           </button>
+          <div style="text-align:center;margin-top:12px;">
+            <a href="index.html" class="continue-shopping-btn" style="font-size:0.85rem;padding:8px 20px;background:linear-gradient(135deg,#546e7a,#455a64);">
+              <i class="fas fa-arrow-left"></i> Continue Shopping
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="toast" id="toast">
+      <i class="fas fa-check-circle"></i>
+      <span id="toast-message">Updated!</span>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="cart.js"></script>
+    <script src="age-gate.js"></script>
+  </body>
+</html>

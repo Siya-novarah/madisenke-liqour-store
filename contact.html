@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – Madisenke Liquor Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header / Navbar goes here -->
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li>
+              <a href="admin.html" id="admin-nav-link" style="display: none"
+                ><i class="fas fa-tachometer-alt"></i> Admin</a
+              >
+            </li>
+          </ul>
+
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="contact-page">
+      <div class="contact-container">
+        <!-- Left Side: Contact Info -->
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <p>
+            Have a question about an order, a product, or just want to say hi?
+            We'd love to hear from you.
+          </p>
+
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Our Location</h4>
+              <p><strong>Main Branch:</strong> 2331 Masiyane Street, Tsakani, Brakpan, 1550, GP</p>
+              <p><strong>2nd location:</strong> 115 Bhala Street, Tsakani, Brakpan, 1550, GP</p>
+              <p><strong>3rd location:</strong> 1303 Mbula Street, Tsakani, Brakpan, 1550, GP</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone Number</h4>
+              <!-- ENTER YOUR PHONE NUMBER HERE -->
+              <p>[Insert your phone number here]</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Address</h4>
+              <!-- ENTER YOUR EMAIL HERE -->
+              <p>[Insert your email address here]</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Business Hours</h4>
+              <!-- ENTER YOUR HOURS HERE -->
+              <p>Mon – Sat: [Insert hours]<br />Sun: [Insert hours]</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Contact Form -->
+        <div class="contact-form-wrapper">
+          <h2>Send us a Message</h2>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Your Name *</label>
+              <input
+                type="text"
+                id="contact-name"
+                placeholder="John Doe"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Your Email *</label>
+              <input
+                type="email"
+                id="contact-email"
+                placeholder="john@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message *</label>
+              <textarea
+                id="contact-message"
+                rows="5"
+                placeholder="How can we help you?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" id="contact-submit-btn" class="submit-btn">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Script to handle the form submission -->
+    <script>
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault(); // Prevents the page from refreshing
+
+          const btn = document.getElementById("contact-submit-btn");
+          btn.textContent = "Sending...";
+          btn.disabled = true;
+
+          // Simulate a network request (You can connect this to Supabase or EmailJS later)
+          setTimeout(() => {
+            alert("Thank you! Your message has been sent.");
+            document.getElementById("contact-form").reset(); // Clear the form
+            btn.textContent = "Send Message";
+            btn.disabled = false;
+          }, 1000);
+        });
+    </script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

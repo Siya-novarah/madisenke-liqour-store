@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - Vodka</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+      </div>
+
+      <div class="content">
+        <h1>Vodka Section</h1>
+      </div>
+
+      <div class="liquor-cards" id="section-500ml">
+        <div class="card">
+          <a href="product.html?id=absolut-grapefruit-vodka">
+            <img
+              src="images/absolute-grapefruit.jpg"
+              alt="Absolut Grapefruit Vodka"
+            />
+            <h2>Absolut Grapefruit Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=absolut-lime-vodka">
+            <img src="images/Absolut-lime-750ml.jpg" alt="Absolut Lime Vodka" />
+            <h2>Absolut Lime Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=absolut-vodka">
+            <img src="images/Absolut-Vodka-750ml.jpg" alt="Absolut Vodka" />
+            <h2>Absolut Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=absolut-watermelon-vodka">
+            <img
+              src="images/Absolut-Watermelon-750ml.jpg"
+              alt="Absolut Watermelon Vodka"
+            />
+            <h2>Absolut Watermelon Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=ciroc-vodka">
+            <img src="images/ciroc-vodka.jpg" alt="Ciroc Vodka" />
+            <h2>Ciroc Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=cruz-lush-edition-vodka">
+            <img
+              src="images/Cruz vodka lush edition.jpg"
+              alt="Cruz Lush Edition Vodka"
+            />
+            <h2>Cruz Lush Edition Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=cruz-pineapple-vodka">
+            <img
+              src="images/Cruz vodka pineapple.jpg"
+              alt="Cruz Pineapple Vodka"
+            />
+            <h2>Cruz Pineapple Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=cruz-raspberry-velvet-vodka">
+            <img
+              src="images/Cruz vodka raspberry velvet edition.jpg"
+              alt="Cruz Raspberry Velvet Vodka"
+            />
+            <h2>Cruz Raspberry Velvet Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=cruz-vintage-black-edition-vodka">
+            <img
+              src="images/Cruz vodka vintage black.jpg"
+              alt="Cruz Vintage Black Edition Vodka"
+            />
+            <h2>Cruz Vintage Black Edition Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=cruz-watermelon-vodka">
+            <img
+              src="images/Cruz vodka watermalon.jpg"
+              alt="Cruz Watermelon Vodka"
+            />
+            <h2>Cruz Watermelon Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=pushkin-apple-vodka">
+            <img
+              src="images/pushkin apple vodka.jpg"
+              alt="Pushkin Apple Vodka"
+            />
+            <h2>Pushkin Apple Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=pushkin-botanicals-vodka">
+            <img
+              src="images/Pushkin botanicals vodka.jpg"
+              alt="Pushkin Botanicals Vodka"
+            />
+            <h2>Pushkin Botanicals Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=pushkin-grape-energy-vodka">
+            <img
+              src="images/Pushkin grape energy.jpg"
+              alt="Pushkin Grape Energy Vodka"
+            />
+            <h2>Pushkin Grape Energy Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=pushkin-mango-vodka">
+            <img
+              src="images/Pushkin mango vodka.jpg"
+              alt="Pushkin Mango Vodka"
+            />
+            <h2>Pushkin Mango Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=pushkin-pineapple-vodka">
+            <img
+              src="images/Pushkin pineapple vodka.jpg"
+              alt="Pushkin Pineapple Vodka"
+            />
+            <h2>Pushkin Pineapple Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=pushkin-premium-vodka">
+            <img
+              src="images/Pushkin premium vodka.jpg"
+              alt="Pushkin Premium Vodka"
+            />
+            <h2>Pushkin Premium Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=red-square-original-vodka">
+            <img src="images/Red square.jpg" alt="Red Square Original Vodka" />
+            <h2>Red Square Original Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=russian-bear-original-vodka">
+            <img
+              src="images/russian bear original vodka.jpg"
+              alt="Russian Bear Original Vodka"
+            />
+            <h2>Russian Bear Original Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=russian-bear-vanilla-vodka">
+            <img
+              src="images/russian bear vanilla vodka.jpg"
+              alt="Russian Bear Vanilla Vodka"
+            />
+            <h2>Russian Bear Vanilla Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=skyy-vodka-blood-orange">
+            <img
+              src="images/Skyy vodka blood orange.png"
+              alt="Skyy Vodka Blood Orange"
+            />
+            <h2>Skyy Vodka Blood Orange</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=skyy-vodka-cherry">
+            <img src="images/Skyy vodka cherry.webp" alt="Skyy Vodka Cherry" />
+            <h2>Skyy Vodka Cherry</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=skyy-vodka-citrus">
+            <img src="images/Skyy vodka citrus.png" alt="Skyy Vodka Citrus" />
+            <h2>Skyy Vodka Citrus</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=skyy-vodka-passion-fruit">
+            <img
+              src="images/Skyy vodka passion fruit.png"
+              alt="Skyy Vodka Passion Fruit"
+            />
+            <h2>Skyy Vodka Passion Fruit</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=skyy-vodka-raspberry">
+            <img
+              src="images/Skyy vodka Rasberry.png"
+              alt="Skyy Vodka Raspberry"
+            />
+            <h2>Skyy Vodka Raspberry</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=skyy-vodka-original">
+            <img src="images/Skyy-vodka.png" alt="Skyy Vodka Original" />
+            <h2>Skyy Vodka Original</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=smirnoff-1818-vodka">
+            <img
+              src="images/bSmirnoff_1818_Vodka_750ml.webp"
+              alt="Smirnoff 1818 Vodka"
+            />
+            <h2>Smirnoff 1818 Vodka</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vodka"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 09:00 – 21:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col" id="locations">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

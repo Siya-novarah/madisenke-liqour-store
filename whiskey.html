@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - Whiskey</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+      </div>
+
+      <div class="content">
+        <h1>Whiskey Section</h1>
+        <p>
+          Discover our premium selection of whiskeys, from rich and smoky to
+          smooth and sweet.
+        </p>
+      </div>
+
+      <div class="liquor-cards">
+        <div class="card">
+          <a href="product.html?id=ballantines">
+            <img
+              src="images/Ballantines-blended-scotch-whiskey-750ml.webp"
+              alt="Ballantines"
+            />
+            <h2>Ballantines</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=bells">
+            <img src="images/Bells-750ml.webp" alt="Bells" />
+            <h2>Bells</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=jack-daniel-s-old-no-7">
+            <img
+              src="images/Jack-Daniels-Whiskey.jpg"
+              alt="Jack Daniel's Old No. 7"
+            />
+            <h2>Jack Daniel's Old No. 7</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=jameson-750">
+            <img
+              src="images/Jameson Irish Whiskey.jpg"
+              alt="Jameson Irish Whiskey"
+            />
+            <h2>Jameson Irish Whiskey 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+            data-price="349.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=jameson-select-750">
+            <img
+              src="images/Jameson select reserve.jpg"
+              alt="Jameson Select Reserve"
+            />
+            <h2>Jameson Select Reserve 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="499.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=johnnie-walker-black-label">
+            <img
+              src="images/johnnie-walker-black-label-12-year.webp"
+              alt="Johnnie Walker Black Label"
+            />
+            <h2>Johnnie Walker Black Label</h2>
+          </a>
+          <button class="add-to-cart-btn" data-product="Whiskey">
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=johnnie-walker-red-label">
+            <img src="images/Johhny-red.png" alt="Johnnie Walker Red Label" />
+            <h2>Johnnie Walker Red Label</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=johnnie-walker-blue-label">
+            <img
+              src="images/johnnie-walker-blue-label.webp"
+              alt="Johnnie Walker Blue Label"
+            />
+            <h2>Johnnie Walker Blue Label</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=glenfiddich">
+            <img src="images/Glenfiddich.jpg" alt="Glenfiddich" />
+            <h2>Glenfiddich</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=black-white">
+            <img
+              src="images/black-white-blended-scotch-whisky.webp"
+              alt="Black & White"
+            />
+            <h2>Black & White</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chivas-regal-750ml">
+            <img
+              src="images/Chivas-Regal-12-Year-Old-750ml.webp"
+              alt="Chivas Regal"
+            />
+            <h2>Chivas Regal 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=first-watch">
+            <img src="images/firstwatch whiskey.jpg" alt="First Watch" />
+            <h2>First Watch</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=grant-s">
+            <img src="images/grants-whisky.webp" alt="Grant's" />
+            <h2>Grant's</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=harrier">
+            <img src="images/Harrier.webp" alt="Harrier" />
+            <h2>Harrier</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=j-b">
+            <img src="images/j&b.webp" alt="J&B" />
+            <h2>J&B</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=johnnie-walker-blonde-label">
+            <img
+              src="images/johnnie walker blonde.webp"
+              alt="Johnnie Walker Blonde Label"
+            />
+            <h2>Johnnie Walker Blonde Label</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=scottish-leader">
+            <img
+              src="images/scottish-leader-whisky-750ml.webp"
+              alt="Scottish Leader"
+            />
+            <h2>Scottish Leader</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=the-glenlivet">
+            <img src="images/The Glenlivet.jpg" alt="The Glenlivet" />
+            <h2>The Glenlivet</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=three-ships">
+            <img src="images/three ships.webp" alt="Three Ships" />
+            <h2>Three Ships</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=vat-69">
+            <img src="images/VAT 69.jpg" alt="VAT 69" />
+            <h2>VAT 69</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-product="Whiskey"
+            data-price="299.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 09:00 – 21:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col" id="locations">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>

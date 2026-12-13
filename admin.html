@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard – Madisenke Liquor Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="admin.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+          <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Admin Gate (shown while checking auth) -->
+    <div id="admin-gate" class="admin-gate">
+      <div class="loading-spinner"></div>
+      <p>Verifying admin access…</p>
+    </div>
+
+    <!-- Access Denied -->
+    <div id="access-denied" class="access-denied" style="display: none">
+      <div class="denied-icon"><i class="fas fa-lock"></i></div>
+      <h2>Access Denied</h2>
+      <p>This page is restricted to administrators only.</p>
+      <a href="index.html" class="back-btn"
+        ><i class="fas fa-arrow-left"></i> Back to Store</a
+      >
+    </div>
+
+    <!-- Admin Dashboard (hidden until verified) -->
+    <main id="admin-dashboard" class="admin-dashboard" style="display: none">
+      <div class="admin-header">
+        <h1><i class="fas fa-tachometer-alt"></i> Admin Dashboard</h1>
+        <div class="admin-user-info">
+          <span id="admin-user-name"></span>
+          <button id="admin-signout-btn" class="admin-btn admin-btn-danger">
+            <i class="fas fa-sign-out-alt"></i> Sign Out
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat-card stat-blue">
+          <i class="fas fa-box"></i>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-products">0</span>
+            <span class="stat-label">Products</span>
+          </div>
+        </div>
+        <div class="stat-card stat-green">
+          <i class="fas fa-users"></i>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-users">0</span>
+            <span class="stat-label">Users</span>
+          </div>
+        </div>
+        <div class="stat-card stat-orange">
+          <i class="fas fa-shopping-bag"></i>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-orders">0</span>
+            <span class="stat-label">Orders</span>
+          </div>
+        </div>
+        <div class="stat-card stat-purple">
+          <i class="fas fa-chart-line"></i>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-revenue">R0</span>
+            <span class="stat-label">Revenue</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Revenue Chart -->
+      <div
+        class="admin-chart-container"
+        style="
+          background: white;
+          padding: 20px;
+          border-radius: 12px;
+          margin-bottom: 20px;
+          box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        "
+      >
+        <h3 style="margin-top: 0; color: #1a237e; margin-bottom: 15px">
+          <i class="fas fa-chart-line"></i> Revenue Overview
+        </h3>
+        <canvas id="revenueChart" height="80"></canvas>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="admin-tabs">
+        <button class="tab-btn active" data-tab="products">
+          <i class="fas fa-box"></i> Products
+        </button>
+        <button class="tab-btn" data-tab="orders">
+          <i class="fas fa-receipt"></i> Orders
+        </button>
+        <button class="tab-btn" data-tab="users">
+          <i class="fas fa-users"></i> Users
+        </button>
+        <button class="tab-btn" data-tab="top-products">
+          <i class="fas fa-trophy"></i> Top Products
+        </button>
+      </div>
+
+      <!-- ── PRODUCTS TAB ──────────────────────────────────── -->
+      <div class="tab-content active" id="tab-products">
+        <div class="tab-header">
+          <h2>Manage Products</h2>
+          <button id="add-product-btn" class="admin-btn admin-btn-primary">
+            <i class="fas fa-plus"></i> Add Product
+          </button>
+        </div>
+        <div class="table-search">
+          <input
+            type="text"
+            id="product-search"
+            placeholder="Search products…"
+          />
+        </div>
+        <div class="table-wrapper">
+          <table id="products-table">
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price (R)</th>
+                <th>Stock</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="products-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── ORDERS TAB ────────────────────────────────────── -->
+      <div class="tab-content" id="tab-orders">
+        <div class="tab-header">
+          <h2>Manage Orders</h2>
+        </div>
+        <div class="table-wrapper">
+          <table id="orders-table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Customer</th>
+                <th>Type</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="orders-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── USERS TAB ────────────────────────────────────── -->
+      <div class="tab-content" id="tab-users">
+        <div class="tab-header"><h2>Manage Users</h2></div>
+        <div class="table-wrapper">
+          <table id="users-table">
+            <thead>
+              <tr>
+                <th>Email</th>
+                <th>Full Name</th>
+                <th>Admin</th>
+                <th>Created</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="users-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── TOP PRODUCTS TAB ─────────────────────────────── -->
+      <div class="tab-content" id="tab-top-products">
+        <div class="tab-header"><h2>Top Products</h2></div>
+        <div id="top-products-container" class="top-products-grid"></div>
+      </div>
+    </main>
+
+    <!-- Product Modal (Add / Edit) -->
+    <div id="product-modal-backdrop" class="modal-backdrop">
+      <div
+        class="modal"
+        style="max-width: 600px; max-height: 90vh; overflow-y: auto"
+      >
+        <h2 id="product-modal-title">Add Product</h2>
+        <div
+          id="product-modal-error"
+          style="
+            color: #ff4444;
+            margin-bottom: 12px;
+            display: none;
+            font-size: 0.9rem;
+          "
+        ></div>
+
+        <div class="form-group">
+          <label for="pm-name">Product Name *</label>
+          <input
+            type="text"
+            id="pm-name"
+            placeholder="e.g. Castle Lager 750ML"
+          />
+        </div>
+        <div class="form-group">
+          <label for="pm-id"
+            >Product ID (slug)
+            <small style="color: #777; font-weight: normal"
+              >(auto-generated)</small
+            ></label
+          >
+          <input type="text" id="pm-id" placeholder="e.g. castle-lager-750" />
+        </div>
+        <div class="form-group">
+          <label for="pm-description">Description</label>
+          <textarea
+            id="pm-description"
+            rows="3"
+            placeholder="Product description…"
+          ></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pm-price">Price (R) *</label>
+            <input
+              type="number"
+              id="pm-price"
+              step="0.01"
+              min="0"
+              placeholder="29.99"
+            />
+          </div>
+          <div class="form-group">
+            <label for="pm-stock">Stock Quantity</label>
+            <input
+              type="number"
+              id="pm-stock"
+              step="1"
+              min="0"
+              placeholder="100"
+            />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pm-category">Category</label>
+            <input
+              type="text"
+              id="pm-category"
+              list="category-list"
+              placeholder="e.g. Beer, Tequila"
+            />
+            <datalist id="category-list">
+              <option value="Beer"></option>
+              <option value="Cider"></option>
+              <option value="Wines"></option>
+              <option value="Brandy"></option>
+              <option value="Whiskey"></option>
+              <option value="Vodka"></option>
+              <option value="Gin"></option>
+              <option value="Cognac"></option>
+              <option value="Pre Mixed Drinks"></option>
+              <option value="Liqueurs"></option>
+            </datalist>
+          </div>
+          <div class="form-group">
+            <label for="pm-shipping">Shipping Days</label>
+            <input type="text" id="pm-shipping" placeholder="2-4" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pm-image">Image Path</label>
+          <input type="text" id="pm-image" placeholder="images/product.jpg" />
+        </div>
+
+        <div class="form-section">
+          <h3 class="form-section-title">
+            <i class="fas fa-info-circle"></i> Specifications & Details
+          </h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pm-volume">Volume / Size</label>
+              <input
+                type="text"
+                id="pm-volume"
+                placeholder="e.g. 750ml, 330ml, 1L"
+              />
+            </div>
+            <div class="form-group">
+              <label for="pm-alcohol">Alcohol Content (ABV)</label>
+              <input type="text" id="pm-alcohol" placeholder="e.g. 5%, 43%" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pm-type">Type / Style</label>
+              <input
+                type="text"
+                id="pm-type"
+                placeholder="e.g. Lager, Single Malt"
+              />
+            </div>
+            <div class="form-group">
+              <label for="pm-packaging">Packaging</label>
+              <input
+                type="text"
+                id="pm-packaging"
+                placeholder="e.g. Glass Bottle, Can"
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="pm-country">Country of Origin</label>
+            <input
+              type="text"
+              id="pm-country"
+              placeholder="e.g. South Africa, Scotland"
+            />
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="form-section-header">
+            <div>
+              <h3 class="form-section-title">
+                <i class="fas fa-tags"></i> Bulk Pricing Discounts
+              </h3>
+            </div>
+          </div>
+          <div id="bulk-tiers-container"></div>
+          <button
+            type="button"
+            id="btn-add-bulk-tier"
+            class="admin-btn admin-btn-sm"
+            style="margin-top: 8px"
+          >
+            <i class="fas fa-plus"></i> Add Bulk Tier
+          </button>
+        </div>
+
+        <div class="modal-actions">
+          <button id="pm-cancel" class="btn-cancel">Cancel</button>
+          <button id="pm-submit" class="btn-submit">Save Product</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast">
+      <i class="fas fa-check-circle"></i>
+      <span id="toast-message">Action completed!</span>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js?v=2"></script>
+    <script src="admin.js"></script>
+    <script src="age-gate.js"></script>
+  </body>
+</html>

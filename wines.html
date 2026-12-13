@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madisenke Liquor Store - Wines</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <div class="menu-backdrop"></div>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html" class="logo">Madisenke Liquor Store</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#locations">Locations</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+      <div class="user-actions">
+        <div class="user-greeting">
+          <i class="fas fa-user-circle"></i>
+          <span
+            id="auth-signin-trigger"
+            style="cursor: pointer; font-weight: 600"
+            >Sign In</span
+          >
+        </div>
+        <a href="cart.html" class="cart-icon-link">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count-badge">0</span>
+        </a>
+      </div>
+
+      <div class="content">
+        <h1>Wine Section</h1>
+        <p>
+          Explore our wide selection of fine wines, box wines, sweet & dry
+          varieties, and fortified favorites.
+        </p>
+      </div>
+
+      <div class="liquor-cards" id="section-box-wines">
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-red-5l">
+            <img
+              src="images/4th Street 5L sweet red.jpg"
+              alt="4th Street Sweet Red 5L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Red 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-red-5l"
+            data-name="4th Street Sweet Red 5L"
+            data-product="Wines"
+            data-price="169.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-white-5l">
+            <img
+              src="images/4th Street 5L sweet white.jpg"
+              alt="4th Street Sweet White 5L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet White 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-white-5l"
+            data-name="4th Street Sweet White 5L"
+            data-product="Wines"
+            data-price="169.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-rose-5l">
+            <img
+              src="images/4th Street 5L sweet rose.jpg"
+              alt="4th Street Sweet Rosé 5L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Rosé 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-rose-5l"
+            data-name="4th Street Sweet Rosé 5L"
+            data-product="Wines"
+            data-price="169.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-late-harvest-5l">
+            <img
+              src="images/4th Street 5L sweet late harvest.jpg"
+              alt="4th Street Sweet Late Harvest 5L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Late Harvest 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-late-harvest-5l"
+            data-name="4th Street Sweet Late Harvest 5L"
+            data-product="Wines"
+            data-price="169.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-sweet-red-5l">
+            <img
+              src="images/rain-dance-5l-sweet-red.jpg"
+              alt="Rain Dance Sweet Red 5L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Sweet Red 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-sweet-red-5l"
+            data-name="Rain Dance Sweet Red 5L"
+            data-product="Wines"
+            data-price="164.00"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-dry-red-5l">
+            <img
+              src="images/Rain Dance 5L dry red.jpg"
+              alt="Rain Dance Dry Red 5L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Dry Red 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-dry-red-5l"
+            data-name="Rain Dance Dry Red 5L"
+            data-product="Wines"
+            data-price="164.00"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-sweet-rose-5l">
+            <img
+              src="images/Rain Dance 5L sweet rose.jpg"
+              alt="Rain Dance Sweet Rosé 5L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Sweet Rosé 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-sweet-rose-5l"
+            data-name="Rain Dance Sweet Rosé 5L"
+            data-product="Wines"
+            data-price="164.00"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-johannisburger-white-5l">
+            <img
+              src="images/Rain Dance 5L johannisburger white.jpg"
+              alt="Rain Dance Johannisburger White 5L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Johannisburger White 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-johannisburger-white-5l"
+            data-name="Rain Dance Johannisburger White 5L"
+            data-product="Wines"
+            data-price="164.00"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=drostdy-hof-adelpracht-5l">
+            <img
+              src="images/Drostdy Hof 5L adelpracht.jpg"
+              alt="Drostdy-Hof Adelpracht 5L"
+              loading="lazy"
+            />
+            <h2>Drostdy-Hof Adelpracht 5L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="drostdy-hof-adelpracht-5l"
+            data-name="Drostdy-Hof Adelpracht 5L"
+            data-product="Wines"
+            data-price="189.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-red-3l">
+            <img
+              src="images/4th Street 3L sweet red.jpg"
+              alt="4th Street Sweet Red 3L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Red 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-red-3l"
+            data-name="4th Street Sweet Red 3L"
+            data-product="Wines"
+            data-price="119.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-white-3l">
+            <img
+              src="images/4th Street 3L sweet white.jpg"
+              alt="4th Street Sweet White 3L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet White 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-white-3l"
+            data-name="4th Street Sweet White 3L"
+            data-product="Wines"
+            data-price="119.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-rose-3l">
+            <img
+              src="images/4th Street 3L sweet rose.jpg"
+              alt="4th Street Sweet Rosé 3L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Rosé 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-rose-3l"
+            data-name="4th Street Sweet Rosé 3L"
+            data-product="Wines"
+            data-price="119.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-late-harvest-3l">
+            <img
+              src="images/4th Street 3L sweet late harvest.jpg"
+              alt="4th Street Sweet Late Harvest 3L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Late Harvest 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-late-harvest-3l"
+            data-name="4th Street Sweet Late Harvest 3L"
+            data-product="Wines"
+            data-price="119.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-sweet-red-3l">
+            <img
+              src="images/Robertson 3L sweet red.jpg"
+              alt="Robertson Winery Sweet Red 3L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Sweet Red 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-sweet-red-3l"
+            data-name="Robertson Winery Sweet Red 3L"
+            data-product="Wines"
+            data-price="139.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-sweet-white-3l">
+            <img
+              src="images/Robertson 3L sweet white.jpg"
+              alt="Robertson Winery Sweet White 3L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Sweet White 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-sweet-white-3l"
+            data-name="Robertson Winery Sweet White 3L"
+            data-product="Wines"
+            data-price="139.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-sweet-rose-3l">
+            <img
+              src="images/Robertson 3L sweet rose.jpg"
+              alt="Robertson Winery Sweet Rosé 3L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Sweet Rosé 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-sweet-rose-3l"
+            data-name="Robertson Winery Sweet Rosé 3L"
+            data-product="Wines"
+            data-price="139.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-dry-red-3l">
+            <img
+              src="images/Robertson 3L dry red.jpg"
+              alt="Robertson Winery Dry Red 3L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Dry Red 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-dry-red-3l"
+            data-name="Robertson Winery Dry Red 3L"
+            data-product="Wines"
+            data-price="144.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-dry-white-3l">
+            <img
+              src="images/Robertson 3L dry white.jpg"
+              alt="Robertson Winery Dry White 3L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Dry White 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-dry-white-3l"
+            data-name="Robertson Winery Dry White 3L"
+            data-product="Wines"
+            data-price="144.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-merlot-3l">
+            <img
+              src="images/Robertson 3L merlot.jpg"
+              alt="Robertson Winery Merlot 3L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Merlot 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-merlot-3l"
+            data-name="Robertson Winery Merlot 3L"
+            data-product="Wines"
+            data-price="159.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-sweet-red-3l">
+            <img
+              src="images/Rain Dance 3L sweet red.jpg"
+              alt="Rain Dance Sweet Red 3L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Sweet Red 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-sweet-red-3l"
+            data-name="Rain Dance Sweet Red 3L"
+            data-product="Wines"
+            data-price="114.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-sweet-rose-3l">
+            <img
+              src="images/Rain Dance 3L sweet rose.jpg"
+              alt="Rain Dance Sweet Rosé 3L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Sweet Rosé 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-sweet-rose-3l"
+            data-name="Rain Dance Sweet Rosé 3L"
+            data-product="Wines"
+            data-price="114.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-dry-red-3l">
+            <img
+              src="images/Rain Dance 3L dry red.jpg"
+              alt="Rain Dance Dry Red 3L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Dry Red 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-dry-red-3l"
+            data-name="Rain Dance Dry Red 3L"
+            data-product="Wines"
+            data-price="114.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=rain-dance-johannisburger-white-3l">
+            <img
+              src="images/Rain Dance 3L johannisburger white.jpg"
+              alt="Rain Dance Johannisburger White 3L"
+              loading="lazy"
+            />
+            <h2>Rain Dance Johannisburger White 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="rain-dance-johannisburger-white-3l"
+            data-name="Rain Dance Johannisburger White 3L"
+            data-product="Wines"
+            data-price="114.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=drostdy-hof-adelpracht-3l">
+            <img
+              src="images/Drostdy Hof 3L adelpracht.jpg"
+              alt="Drostdy-Hof Adelpracht 3L"
+              loading="lazy"
+            />
+            <h2>Drostdy-Hof Adelpracht 3L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="drostdy-hof-adelpracht-3l"
+            data-name="Drostdy-Hof Adelpracht 3L"
+            data-product="Wines"
+            data-price="134.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- ── Bottles & 1L Packs ──────────────────────────────── -->
+      <div class="content">
+        <h1>Bottles & 1L Packs</h1>
+        <p>
+          Convenient individual packs and varietals from top South African
+          wineries.
+        </p>
+      </div>
+      <div class="liquor-cards" id="section-1l-wines">
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-red-1l">
+            <img
+              src="images/4th Street 1L sweet red.jpg"
+              alt="4th Street Sweet Red 1L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Red 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-red-1l"
+            data-name="4th Street Sweet Red 1L"
+            data-product="Wines"
+            data-price="49.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-white-1l">
+            <img
+              src="images/4th Street 1L sweet white.jpg"
+              alt="4th Street Sweet White 1L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet White 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-white-1l"
+            data-name="4th Street Sweet White 1L"
+            data-product="Wines"
+            data-price="49.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-rose-1l">
+            <img
+              src="images/4th Street 1L sweet rose.jpg"
+              alt="4th Street Sweet Rosé 1L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Rosé 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-rose-1l"
+            data-name="4th Street Sweet Rosé 1L"
+            data-product="Wines"
+            data-price="49.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=4th-street-sweet-late-harvest-1l">
+            <img
+              src="images/4th Street 1L sweet late harvest.jpg"
+              alt="4th Street Sweet Late Harvest 1L"
+              loading="lazy"
+            />
+            <h2>4th Street Sweet Late Harvest 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="4th-street-sweet-late-harvest-1l"
+            data-name="4th Street Sweet Late Harvest 1L"
+            data-product="Wines"
+            data-price="49.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-sweet-red-1l">
+            <img
+              src="images/Robertson 1L sweet red.jpg"
+              alt="Robertson Winery Sweet Red 1L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Sweet Red 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-sweet-red-1l"
+            data-name="Robertson Winery Sweet Red 1L"
+            data-product="Wines"
+            data-price="54.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-sweet-white-1l">
+            <img
+              src="images/Robertson 1L sweet white.jpg"
+              alt="Robertson Winery Sweet White 1L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Sweet White 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-sweet-white-1l"
+            data-name="Robertson Winery Sweet White 1L"
+            data-product="Wines"
+            data-price="54.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-sweet-rose-1l">
+            <img
+              src="images/Robertson 1L sweet rose.jpg"
+              alt="Robertson Winery Sweet Rosé 1L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Sweet Rosé 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-sweet-rose-1l"
+            data-name="Robertson Winery Sweet Rosé 1L"
+            data-product="Wines"
+            data-price="54.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-dry-red-1l">
+            <img
+              src="images/Robertson 1L dry red.jpg"
+              alt="Robertson Winery Dry Red 1L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Dry Red 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-dry-red-1l"
+            data-name="Robertson Winery Dry Red 1L"
+            data-product="Wines"
+            data-price="59.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-dry-white-1l">
+            <img
+              src="images/Robertson 1L dry white.jpg"
+              alt="Robertson Winery Dry White 1L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Dry White 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-dry-white-1l"
+            data-name="Robertson Winery Dry White 1L"
+            data-product="Wines"
+            data-price="59.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=robertson-merlot-1l">
+            <img
+              src="images/Robertson 1L merlot.jpg"
+              alt="Robertson Winery Merlot 1L"
+              loading="lazy"
+            />
+            <h2>Robertson Winery Merlot 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="robertson-merlot-1l"
+            data-name="Robertson Winery Merlot 1L"
+            data-product="Wines"
+            data-price="64.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=drostdy-hof-adelpracht-1l">
+            <img
+              src="images/Drostdy Hof 1L adelpracht.jpg"
+              alt="Drostdy-Hof Adelpracht 1L"
+              loading="lazy"
+            />
+            <h2>Drostdy-Hof Adelpracht 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="drostdy-hof-adelpracht-1l"
+            data-name="Drostdy-Hof Adelpracht 1L"
+            data-product="Wines"
+            data-price="59.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- ── Fortified Wines & Sherry ────────────────────────── -->
+      <div class="content">
+        <h1>Fortified Wines & Sherry</h1>
+        <p>Traditional, rich, and warming Old Brown Sherry favorites.</p>
+      </div>
+      <div class="liquor-cards" id="section-sherry">
+        <div class="card">
+          <a href="product.html?id=sedgwicks-old-brown-sherry-750">
+            <img
+              src="images/Sedgwicks Old Brown Sherry 750ml.jpg"
+              alt="Sedgwick's Old Brown Sherry 750ML"
+              loading="lazy"
+            />
+            <h2>Sedgwick's Old Brown Sherry 750ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="sedgwicks-old-brown-sherry-750"
+            data-name="Sedgwick's Old Brown Sherry 750ML"
+            data-product="Wines"
+            data-price="54.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sedgwicks-old-brown-sherry-1l">
+            <img
+              src="images/Sedgwicks Old Brown Sherry 1l.jpg"
+              alt="Sedgwick's Old Brown Sherry 1L"
+              loading="lazy"
+            />
+            <h2>Sedgwick's Old Brown Sherry 1L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="sedgwicks-old-brown-sherry-1l"
+            data-name="Sedgwick's Old Brown Sherry 1L"
+            data-product="Wines"
+            data-price="69.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sedgwicks-old-brown-sherry-2l">
+            <img
+              src="images/Sedgwicks Old Brown Sherry 2l.jpg"
+              alt="Sedgwick's Old Brown Sherry 2L"
+              loading="lazy"
+            />
+            <h2>Sedgwick's Old Brown Sherry 2L</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="sedgwicks-old-brown-sherry-2l"
+            data-name="Sedgwick's Old Brown Sherry 2L"
+            data-product="Wines"
+            data-price="129.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sedgwicks-old-brown-sherry-375">
+            <img
+              src="images/Sedgwicks Old Brown Sherry 375ml.jpg"
+              alt="Sedgwick's Old Brown Sherry 375ML"
+              loading="lazy"
+            />
+            <h2>Sedgwick's Old Brown Sherry 375ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="sedgwicks-old-brown-sherry-375"
+            data-name="Sedgwick's Old Brown Sherry 375ML"
+            data-product="Wines"
+            data-price="34.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=sedgwicks-old-brown-sherry-200">
+            <img
+              src="images/Sedgwicks Old Brown Sherry 200ml.jpg"
+              alt="Sedgwick's Old Brown Sherry 200ML"
+              loading="lazy"
+            />
+            <h2>Sedgwick's Old Brown Sherry 200ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="sedgwicks-old-brown-sherry-200"
+            data-name="Sedgwick's Old Brown Sherry 200ML"
+            data-product="Wines"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- ── Sparkling Wine Cans ─────────────────────────────── -->
+      <div class="content">
+        <h1>Sparkling Wines (Cans)</h1>
+        <p>
+          Crisp, bubbly, and ready-to-drink sparkling wine in convenient cans.
+        </p>
+      </div>
+      <div class="liquor-cards" id="section-sparkling">
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-red-250">
+            <img
+              src="images/250 chateau red wine.jpg"
+              alt="Chateau Del Rei Sweet Red 250ML"
+              loading="lazy"
+            />
+            <h2>Chateau Del Rei Sweet Red 250ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="chateau-del-rei-sweet-red-250"
+            data-name="Chateau Del Rei Sweet Red 250ML"
+            data-product="Wines"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-white-250">
+            <img
+              src="images/250 chateau white wine.jpg"
+              alt="Chateau Del Rei Sweet White 250ML"
+              loading="lazy"
+            />
+            <h2>Chateau Del Rei Sweet White 250ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="chateau-del-rei-sweet-white-250"
+            data-name="Chateau Del Rei Sweet White 250ML"
+            data-product="Wines"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-rose-250">
+            <img
+              src="images/250 chataeu rose wine.jpg"
+              alt="Chateau Del Rei Sweet Rosé 250ML"
+              loading="lazy"
+            />
+            <h2>Chateau Del Rei Sweet Rosé 250ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="chateau-del-rei-sweet-rose-250"
+            data-name="Chateau Del Rei Sweet Rosé 250ML"
+            data-product="Wines"
+            data-price="16.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+        <div class="card">
+          <a href="product.html?id=chateau-del-rei-sweet-white-440">
+            <img
+              src="images/440 chateau sweet white wine.webp"
+              alt="Chateau Del Rei Sweet White 440ML"
+              loading="lazy"
+            />
+            <h2>Chateau Del Rei Sweet White 440ML</h2>
+          </a>
+          <button
+            class="add-to-cart-btn"
+            data-id="chateau-del-rei-sweet-white-440"
+            data-name="Chateau Del Rei Sweet White 440ML"
+            data-product="Wines"
+            data-price="24.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="warning">
+      <p>
+        ALCOHOL NOT FOR SALE TO PERSONS UNDER THE AGE OF 18 | Drink Responsibly
+      </p>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- About Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">About Us</h3>
+          <p class="footer-about-text">
+            Madisenke Liquor Store has been serving the community with the
+            finest selection of wines, spirits, beers, and more. We pride
+            ourselves on quality, value, and exceptional customer service.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col" id="contact">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-list">
+            <li><i class="fas fa-phone"></i> +27 71 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@madisenke.co.za</li>
+            <li><i class="fas fa-clock"></i> Mon – Sat: 09:00 – 21:00</li>
+            <li><i class="fas fa-clock"></i> Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <!-- Other Store Locations -->
+        <div class="footer-col" id="locations">
+          <h3 class="footer-heading">Our Locations</h3>
+          <ul class="footer-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Main Branch</strong><br />
+              2331 Masiyane Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>2nd location</strong><br />
+              115 Bhala Street, Tsakani, Brakpan, 1550, GP
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>3rd location</strong><br />
+              1303 Mbula Street, Tsakani, Brakpan, 1550, GP
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" title="WhatsApp" class="footer-social-link">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#" title="Facebook" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" title="Instagram" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" title="TikTok" class="footer-social-link">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Madisenke Liquor Store. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart-global.js"></script>
+    <script src="product.js"></script>
+  <script src="age-gate.js"></script>
+  </body>
+</html>
