@@ -86,14 +86,27 @@
     return params.get("id");
   }
 
+  function getFallbackBackUrl() {
+    if (document.referrer) {
+      try {
+        const ref = new URL(document.referrer);
+        if (ref.origin === window.location.origin && !ref.pathname.endsWith("product.html")) {
+          return document.referrer;
+        }
+      } catch {}
+    }
+    return "index.html";
+  }
+
   function showError(title, message) {
     loadingState.style.display = "none";
+    const backHref = getFallbackBackUrl();
     page.innerHTML += `
       <div class="error-state fade-in">
         <div class="error-icon"><i class="fas fa-wine-bottle"></i></div>
         <h2>${title}</h2>
         <p>${message}</p>
-        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        <a href="${backHref}" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Products</a>
       </div>`;
   }
 
@@ -145,17 +158,20 @@
     const specsHTML = renderSpecs(p.details);
     const relatedHTML = renderRelated(p);
 
+    const categoryPage = getCategoryPage(p.category);
+    const backLabel = categoryPage === "index.html" ? "Back to Products" : `Back to ${p.category}`;
+
     page.innerHTML = `
       <nav class="breadcrumb fade-in" aria-label="Breadcrumb">
         <a href="index.html"><i class="fas fa-home"></i> Home</a>
         <span class="separator"><i class="fas fa-chevron-right"></i></span>
-        <a href="${getCategoryPage(p.category)}">${p.category}</a>
+        <a href="${categoryPage}">${p.category}</a>
         <span class="separator"><i class="fas fa-chevron-right"></i></span>
         <span class="current">${p.name}</span>
       </nav>
 
       <div class="top-actions fade-in">
-        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        <a href="${categoryPage}" class="back-btn"><i class="fas fa-arrow-left"></i> ${backLabel}</a>
         <div class="action-buttons">
           <div class="share-wrapper">
             <button class="share-btn" id="share-btn"><i class="fas fa-share-alt"></i> Share</button>
@@ -308,18 +324,20 @@
   }
 
   function getCategoryPage(category) {
+    if (!category) return "index.html";
     const map = {
-      Beer: "beer.html",
-      Cider: "cider.html",
-      Whiskey: "whiskey.html",
-      Vodka: "vodka.html",
-      Gin: "gin.html",
-      Brandy: "brandy.html",
-      Cognac: "cognac.html",
-      "Pre Mixed Drinks": "rtd.html",
-      Wines: "wines.html",
+      beer: "beer.html",
+      cider: "cider.html",
+      whiskey: "whiskey.html",
+      vodka: "vodka.html",
+      gin: "gin.html",
+      brandy: "brandy.html",
+      cognac: "cognac.html",
+      liqueur: "Liqueur.html",
+      "pre mixed drinks": "rtd.html",
+      wines: "wines.html",
     };
-    return map[category] || "index.html";
+    return map[category.trim().toLowerCase()] || "index.html";
   }
 
   function updateCartCountBadge() {
